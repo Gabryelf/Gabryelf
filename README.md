@@ -1,5 +1,8 @@
 <div align="center">
 <!-- Разделитель -->
+  
+<!-- Анимация змейки --> 
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabryelf/Gabryelf/output/github-contribution-grid-snake-dark.svg" /> <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Gabryelf/Gabryelf/output/github-contribution-grid-snake.svg" /> </picture>
 
 <!-- ШАПКА (бирюзово-голубой терминальный стиль) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:0E7490&height=200&section=header&text=Gab%20Hub&fontSize=50&fontAlignY=35&animation=fadeIn&desc=&descAlignY=55&descSize=20&fontColor=ffffff" />
